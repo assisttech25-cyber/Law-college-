@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Top Section (Header + Navigation) -->
+  <div class="topbar">
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <img src="https://via.placeholder.com/60" alt="College Logo">
+        <h1>My College</h1>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="menu-toggle">☰</div>
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#">About ▼</a>
+          <ul class="dropdown">
+            <li><a href="#">History</a></li>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Faculty</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Academics ▼</a>
+          <ul class="dropdown">
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Departments</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Slider -->
+  <section class="slider">
+    <div class="slides">
+      <div class="slide active"><img src="https://picsum.photos/1000/350?random=1" alt=""></div>
+      <div class="slide"><img src="https://picsum.photos/1000/350?random=2" alt=""></div>
+      <div class="slide"><img src="https://picsum.photos/1000/350?random=3" alt=""></div>
+    </div>
+    <div class="controls">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </section>
+
+  <!-- Main Section -->
+  <main class="container">
+    <!-- Left Notice -->
+    <div class="notice">
+      <h2>Notice Updates</h2>
+      <marquee behavior="scroll" direction="up" scrollamount="3" height="200px">
+        <p>📢 Admission open for 2025 batch</p>
+        <p>📢 Sports meet on Oct 15</p>
+        <p>📢 Semester exams from Nov 2</p>
+        <p>📢 Fest "Udaan" on Dec 10</p>
+      </marquee>
+    </div>
+
+    <!-- Right Content -->
+    <div class="right-content">
+      <h2>Latest News</h2>
+      <p>Welcome to our official college website. Stay tuned for updates about events, results, and announcements.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec mattis, justo nec tincidunt accumsan.</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My College | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
